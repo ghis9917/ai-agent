@@ -1,0 +1,2 @@
+MAX_CHARS = 10_000
+MAX_ITER = 5
